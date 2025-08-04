@@ -43,7 +43,7 @@ else:
     face_cascade = None # Set to None to handle later
 
 # Gemini API key and endpoint (update if needed)
-GEMINI_API_KEY = "AIzaSyDyyN2MFhuSkHWsK60lxdy2wroUTjz6O5M"  # <-- Update if needed
+GEMINI_API_KEY = "YOUR GEMINI API KEY"  # <-- Update if needed
 GEMINI_API_URL = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-flash:generateContent?key=" + GEMINI_API_KEY  # <-- Update if needed
 
 @app.route("/", methods=["GET"])
